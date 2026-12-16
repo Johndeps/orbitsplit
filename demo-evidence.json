@@ -1,0 +1,20 @@
+{
+  "destination": "GDKXNQ56MGWHGB73VD5O7KG4XGAGDJUHDQ622O5LCJY64PYWIC6LXW7D",
+  "members": {
+    "ani": {
+      "public": "GAIWT64MDK3MBTKZRQKC2POACQALYXSNLQRWP4AIA3LSOYLGODEDFAHX",
+      "tx_hash": "acae782896f77c74a0baff064a7e3bc5e70e9e3f05dc957642b48cec8ed5eefe"
+    },
+    "budi": {
+      "public": "GBPDBR5D46OEOHWHVHSWZXDSNTGMYDQZUGJH7SUKIFZH4BPTU6AGU53Z",
+      "tx_hash": "fc74d19211d35b6ee4ca54ea2e8da73d75b5d5f8744b730fe0f063fe889df2a7"
+    },
+    "citra": {
+      "public": "GCZV52APPYQN2CE56I4V5VQCIYWG7SE4QSKVOFOCOR32EVGRQGIJIGDK",
+      "tx_hash": "fc0e1d30f02cd325241149738305e3487405c4af13adc22bb796bef30473c542"
+    }
+  },
+  "target_xlm": "30",
+  "group": "arisan-rt",
+  "amount_per_member_xlm": "10"
+}
